@@ -1,12 +1,15 @@
 {
   "name": "@angulartoolsdr/dropdown-filter",
-  "version": "22.2.6",
+  "version": "22.3.0",
   "peerDependencies": {
-    "@angular/common": "22.2.6",
-    "@angular/core": "22.2.6",
-    "@angular/material": "22.2.7",
-    "@angular/forms": "22.2.6",
-    "@angulartoolsdr/translation": "22.2.6"
+    "@angular/common": "22.3.0",
+    "@angular/core": "22.3.0",
+    "@angular/material": "22.3.0",
+    "@angular/forms": "22.3.0",
+    "@angulartoolsdr/translation": "22.3.0"
   },
-  "sideEffects": false
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/public-api.ts"
+  }
 }
