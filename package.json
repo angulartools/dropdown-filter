@@ -1,12 +1,12 @@
 {
   "name": "@angulartoolsdr/dropdown-filter",
-  "version": "22.3.0",
+  "version": "22.3.4",
   "peerDependencies": {
-    "@angular/common": "22.3.0",
-    "@angular/core": "22.3.0",
-    "@angular/material": "22.3.0",
-    "@angular/forms": "22.3.0",
-    "@angulartoolsdr/translation": "22.3.0"
+    "@angular/common": "22.3.4",
+    "@angular/core": "22.3.4",
+    "@angular/material": "22.3.4",
+    "@angular/forms": "22.3.4",
+    "@angulartoolsdr/translation": "22.3.4"
   },
   "sideEffects": false,
   "exports": {
